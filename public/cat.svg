@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Rudy kot w słuchawkach">
+<defs>
+ <linearGradient id="fur" x2=".8" y2="1"><stop stop-color="#f8b257"/><stop offset=".52" stop-color="#dc7834"/><stop offset="1" stop-color="#a94622"/></linearGradient>
+ <linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffd38a"/><stop offset="1" stop-color="#ed9b52"/></linearGradient>
+ <linearGradient id="ear" x2="1" y2="1"><stop stop-color="#e4a181"/><stop offset="1" stop-color="#af573c"/></linearGradient>
+ <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#6b8273"/><stop offset=".35" stop-color="#263c35"/><stop offset="1" stop-color="#142920"/></linearGradient>
+ <linearGradient id="radio" x2="0" y2="1"><stop stop-color="#f7be43"/><stop offset=".55" stop-color="#df8032"/><stop offset="1" stop-color="#ad4e26"/></linearGradient>
+ <radialGradient id="speaker"><stop stop-color="#d8df86"/><stop offset=".2" stop-color="#536348"/><stop offset=".43" stop-color="#293c31"/><stop offset=".7" stop-color="#536b47"/><stop offset=".8" stop-color="#e0ca63"/><stop offset=".91" stop-color="#344b35"/><stop offset="1" stop-color="#23392c"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+ <pattern id="grill" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 2H6" stroke="#a1642b" stroke-width="1.5" opacity=".7"/></pattern>
+</defs>
+<g fill="none" stroke="#3b9f88" stroke-width="2" opacity=".62">
+ <path d="M12 200C70 130 102 239 174 146S299 88 340 30"/>
+ <path d="M1 217C80 139 105 255 185 159S312 94 353 29"/>
+ <path d="M18 238C92 160 121 271 194 171S325 102 364 31"/>
+ <path d="M31 254C112 187 134 276 212 180S338 112 377 39"/>
+</g>
+<g fill="#208e99" opacity=".85" font-family="Arial,sans-serif" font-weight="bold">
+ <text x="424" y="79" font-size="32">♫</text><text x="444" y="196" font-size="27">♪</text><text x="46" y="180" font-size="23">♪</text>
+</g>
+<ellipse cx="258" cy="342" rx="191" ry="12" fill="#435323" opacity=".32" filter="url(#shadow)"/>
+<circle cx="112" cy="253" r="65" fill="url(#speaker)" stroke="#63743c" stroke-width="3"/>
+<circle cx="112" cy="253" r="47" fill="none" stroke="#c7d17c" stroke-width="2" opacity=".7"/>
+<g transform="rotate(-5 195 280)">
+ <path d="M144 236v-13q0-12 13-12h57q12 0 12 12v13" fill="none" stroke="#9e682d" stroke-width="8"/>
+ <rect x="124" y="235" width="128" height="94" rx="17" fill="url(#radio)" stroke="#92552d" stroke-width="3"/>
+ <rect x="136" y="245" width="103" height="54" rx="7" fill="#efd66c" stroke="#a2632b" stroke-width="2"/>
+ <rect x="140" y="249" width="95" height="46" rx="4" fill="url(#grill)"/>
+ <circle cx="151" cy="312" r="7" fill="#415f3b" stroke="#e6c261" stroke-width="2"/>
+ <circle cx="215" cy="312" r="5" fill="#80a849"/><circle cx="231" cy="312" r="5" fill="#eacb54"/>
+ <text x="174" y="289" font-size="30" fill="#278c9a" font-family="Arial" font-weight="bold">♫</text>
+</g>
+<!-- body and tail -->
+<path d="M383 305q58 9 54-35-2-22-17-24-11 0-13 9 24 11 8 24-12 9-37 1" fill="url(#fur)" stroke="#a34c27" stroke-width="3"/>
+<path d="M281 172q-30 30-34 83-6 39 19 64 25 19 83 16 50-2 64-35 12-36-16-91-22-44-64-52z" fill="url(#fur)" stroke="#a24e27" stroke-width="3"/>
+<path d="M285 198q-25 43-18 83 5 31 39 39l30-6q-31-32-20-78z" fill="url(#light)" opacity=".8"/>
+<g fill="none" stroke="#ae5428" stroke-linecap="round" opacity=".7">
+ <path d="M373 199q23 12 32 31M382 222q16 8 27 25M383 244q19 7 28 20M380 265q14 6 22 17" stroke-width="7"/>
+</g>
+<path d="M278 278q-12 18-13 41-4 14 9 20 12 5 28 0 8-4 8-13l2-42" fill="url(#fur)" stroke="#a34d28" stroke-width="2.5"/>
+<path d="M334 280q-8 20-8 43-1 16 12 19 16 5 28-2 7-5 5-16l-3-39" fill="url(#fur)" stroke="#a34d28" stroke-width="2.5"/>
+<g stroke="#a34d28" fill="none" stroke-width="2" stroke-linecap="round"><path d="M277 330l-2 7m13-7-1 8m52-7-1 9m14-9 1 8"/></g>
+<!-- headphones behind ears -->
+<path d="M254 131q-4-86 73-98 80-8 87 85" fill="none" stroke="#172c25" stroke-width="14" stroke-linecap="round"/>
+<path d="M257 111q4-65 70-74 66-6 80 67" fill="none" stroke="#668174" stroke-width="4" stroke-linecap="round"/>
+<!-- ears and face -->
+<path d="M259 103l-5-67q1-9 9-3l47 41q24-9 46-2l41-42q8-6 9 5l-2 76q12 23 5 48-7 39-48 54-36 13-73-1-37-15-44-49-5-33 15-60z" fill="url(#fur)" stroke="#a44f28" stroke-width="3"/>
+<path d="M263 86l-2-42 34 35zM367 79l31-36-3 48z" fill="url(#ear)" stroke="#b65c37" stroke-width="2"/>
+<g fill="#a84e25" opacity=".8">
+ <path d="M310 77l8 25 5-27zM327 74l4 24 9-25zM344 76l-5 24 13-22z"/>
+ <path d="M247 123l24 7-24 2zM247 139l23 5-23 4zM407 119l-22 10 23-3zM409 137l-22 8 21-1z"/>
+</g>
+<path d="M271 157q6-19 29-20 18 2 28 19 14-18 31-18 25 0 29 20-8 34-55 44-48-4-62-45z" fill="url(#light)" opacity=".9"/>
+<!-- eyes -->
+<path d="M263 124q15-18 35-5-9 20-25 17zM348 119q22-16 40 1-13 18-29 15z" fill="#adc46e" stroke="#694628" stroke-width="3"/>
+<ellipse cx="282" cy="124" rx="4" ry="11" fill="#263927"/><ellipse cx="368" cy="123" rx="4" ry="11" fill="#263927"/>
+<circle cx="278" cy="119" r="3" fill="#fff3cd"/><circle cx="365" cy="118" r="3" fill="#fff3cd"/>
+<path d="M311 151q15-6 29 0l-14 11z" fill="#9c4a36" stroke="#85432b" stroke-width="2"/>
+<path d="M326 162v8q-8 10-17 4m17-4q8 9 17 2" fill="none" stroke="#85432b" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="none" stroke="#70482d" stroke-width="1.8" opacity=".85" stroke-linecap="round">
+ <path d="M296 157q-23-8-48-5m46 12q-23-4-48 3m51 3q-21 1-42 12M356 156q23-9 48-7m-46 14q24-5 48 1m-47 6q23 0 44 12"/>
+</g>
+<g fill="url(#metal)" stroke="#1b3028" stroke-width="3">
+ <rect x="237" y="101" width="23" height="61" rx="11" transform="rotate(-9 248 132)"/>
+ <rect x="397" y="99" width="24" height="64" rx="11" transform="rotate(8 409 131)"/>
+</g>
+<path d="M412 112q9 18 0 38" fill="none" stroke="#829688" stroke-width="3" stroke-linecap="round"/>
+</svg>

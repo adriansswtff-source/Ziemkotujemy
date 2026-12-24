@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#137c78">
+  <title>ZiemKotujemy.NA — pliki Ziemkota</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="mini-brand" href="./" aria-label="Strona główna"><span class="paw">✦</span> ZK<span class="mini-dot">.</span></a>
+      <div class="top-right"><span id="accountLabel" class="account-label">Gość</span><button id="accountButton" class="top-button">Zaloguj się</button><button id="logout" class="top-button" hidden>Wyloguj</button></div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-lines" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> SERWIS PLIKÓW</div>
+          <h1>ZiemKotujemy<span>.NA</span></h1>
+          <p class="tagline">Przechowuj i pobieraj pliki</p>
+          <div class="hero-divider"></div>
+          <h2>Witaj w kociej bibliotece!</h2>
+          <p class="intro">Pliki od Ziemkota w jednym miejscu. Zaloguj się, znajdź coś dla siebie i pobierz.</p>
+          <a class="primary" href="#biblioteka">Przejdź do biblioteki <span aria-hidden="true">↓</span></a>
+        </div>
+        <img class="cat-art" src="cat-photo.png" alt="Rudy kot Ziemkot">
+      </div>
+    </section>
+    <section class="library" id="biblioteka">
+      <div class="section-head">
+        <div><div class="section-kicker">KATALOG ZIEMKOTA</div><h2>Biblioteka plików</h2></div>
+        <span id="count" class="count">Biblioteka</span>
+      </div>
+      <section id="admin" class="admin" hidden>
+        <div class="section-kicker">TYLKO DLA ZIEMKOTA</div>
+        <h2>Dodaj plik</h2>
+        <form id="uploadForm">
+          <div class="field"><label for="uploadFile">Plik (do 100 MB)</label><input id="uploadFile" type="file" required></div>
+          <div class="field"><label for="uploadImage">Zdjęcie (opcjonalnie)</label><input id="uploadImage" type="file" accept="image/*"></div>
+          <div class="field wide"><label for="uploadTitle">Nazwa</label><input id="uploadTitle" type="text" required maxlength="100" placeholder="Jak plik ma się nazywać w bibliotece"></div>
+          <div class="field wide"><label for="uploadDescription">Opis (opcjonalnie)</label><textarea id="uploadDescription" rows="3" maxlength="1000" placeholder="Co to za plik i do czego służy"></textarea></div>
+          <img id="imagePreview" class="image-preview" alt="Podgląd zdjęcia" hidden>
+          <div class="wide upload-foot"><button id="uploadSubmit" class="primary" type="submit">Dodaj do biblioteki</button><p id="uploadStatus" role="status" aria-live="polite"></p></div>
+        </form>
+      </section>
+      <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Szukaj po nazwie lub opisie…" aria-label="Szukaj pliku"></div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="fileList" class="file-list"></div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><strong>ZiemKotujemy.NA</strong><span>Biblioteka plików · Ziemkot</span></div></footer>
+  <dialog id="authDialog">
+    <div class="dialog-head"><h2 id="authTitle">Logowanie</h2><button id="closeDialog" class="close" aria-label="Zamknij">×</button></div>
+    <p id="authIntro">Zaloguj się, aby pobierać pliki.</p>
+    <form id="authForm">
+      <label for="username">Nick</label><input id="username" autocomplete="username" required minlength="3" maxlength="24" pattern="[A-Za-z0-9_]+">
+      <label for="password">Hasło</label><input id="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128">
+      <p id="authError" class="error" role="alert"></p>
+      <button id="authSubmit" class="primary" type="submit">Zaloguj się</button>
+    </form>
+    <button id="switchAuth" class="link-button">Nie masz konta? Zarejestruj się</button>
+  </dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
